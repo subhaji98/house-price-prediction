@@ -1,0 +1,31 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Generated model artifacts
+models/*.joblib
+
+# Data
+data/raw/
+data/processed/
+
+# Reports generated locally
+reports/*.csv
+
+# Environment variables
+.env
+
+# Pytest
+.pytest_cache/
